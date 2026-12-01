@@ -1,0 +1,680 @@
+Script started on 2026-12-01 16:26:47+00:00 [TERM="xterm-256color" TTY="/dev/pts/5" COLUMNS="76" LINES="41"]
+[?2004h]0;oksana@DESKTOP-523JC61: ~/lab4[01;32moksana@DESKTOP-523JC61[00m:[01;34m~/lab4[00m$ [7mexport TZ=Europe/Kyiv[27m
+[7mexport PS1='\u@\h [\D{%Y-%m-%d %H:%M:%S}] \w\$ '[27m[Aexport TZ=Europe/Kyiv
+export PS1='\u@\h [\D{%Y-%m-%d %H:%M:%S}] \w\$ '
+[?2004l[?2004hoksana@DESKTOP-523JC61 [2026-12-01 16:26:52] ~/lab4$ [7mwhoami; hostname; date[27mwhoami; hostname; date
+[?2004loksana
+DESKTOP-523JC61
+Tue Dec  1 18:27:03 EET 2026
+[?2004hoksana@DESKTOP-523JC61 [2026-12-01 18:27:03] ~/lab4$ [7mip route show default[27mip route show default
+[?2004ldefault via [1;35m172.29.96.1 [0mdev [1;36meth0 [0mproto kernel onlink 
+[?2004hoksana@DESKTOP-523JC61 [2026-12-01 18:27:36] ~/lab4$ [7mexport PS1='\[\e[01;32m[27m[7m\[27m[7m]\u@\h\[\e[0m\] \[\e[33m\][\D{%Y-%m-%d %H:%M:%S}]\[\e[0m\] \[\e[01;34m\]\w\[27m[7m[[27m[7m\e[0m\]\$ '[27m[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cexport PS1='\[\e[01;32m\]\u@\h\[\e[0m\] \[\e[33m\][\D{%Y-%m-%d %H:%M:%S}]\[\e[0m\] \[\e[01;34m\]\w\[\e[0m\]\$ '
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:28:23][0m [01;34m~/lab4[0m$ [7mip route show default[27mip route show default
+[?2004ldefault via [1;35m172.29.96.1 [0mdev [1;36meth0 [0mproto kernel onlink 
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:28:41][0m [01;34m~/lab4[0m$ [7msudo iptables-save > ~/[27m[7ml[27m[7mab4/iptables_backup.rules[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:28:41][0m [01;34m~/lab4[0m$ sudo iptables-save > ~/lab4/iptables_backup.rules
+[?2004l[sudo: authenticate] Password: ********        
+sudo: 'iptables-save': command not found
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:28:58][0m [01;34m~/lab4[0m$ [7msudo apt update[27m
+[7msudo apt install -y iptables[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:28:58][0m [01;34m~/lab4[0m$ sudo apt update
+sudo apt install -y iptables\[K
+[?2004l[33m0% [Working][0m            Hit:1 http://security.ubuntu.com/ubuntu resolute-security InRelease
+[33m0% [Waiting for headers] [Connecting to ppa.launchpadcontent.net (185.125.1[0m                                                                           Hit:2 http://archive.ubuntu.com/ubuntu resolute InRelease
+[33m                                                                           0% [Connecting to ppa.launchpadcontent.net (185.125.189.186)][0m[33m0% [Waiting for headers] [Connecting to ppa.launchpadcontent.net (185.125.1[0m[33m0% [Waiting for headers] [Connecting to ppa.launchpadcontent.net (185.125.1[0m                                                                           Get:3 http://archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+[33m0% [3 InRelease 791 B/137 kB 1%] [Connected to ppa.launchpadcontent.net (18[0m[33m                                                                           0% [Waiting for headers][0m[33m0% [Waiting for headers] [Waiting for headers][0m                                              Hit:4 http://archive.ubuntu.com/ubuntu resolute-backports InRelease
+[33m                                              0% [Waiting for headers][0m[33m0% [Waiting for headers] [Waiting for headers][0m                                              Hit:5 https://ppa.launchpadcontent.net/wireshark-dev/stable/ubuntu resolute InRelease
+[33m                                              0% [Waiting for headers][0m[33m30% [Waiting for headers][0m                         Get:6 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [930 kB]
+[33m30% [6 Packages 790 B/930 kB 0%][0m[33m81% [6 Packages 678 kB/930 kB 73%][0m[33m                                  100% [Working][0m[33m100% [6 Packages store 0 B][0m[33m                           100% [Working][0m              Fetched 1067 kB in 1s (859 kB/s)
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 4%Reading package lists... 4%Reading package lists... 6%Reading package lists... 6%Reading package lists... 56%Reading package lists... 56%Reading package lists... 77%Reading package lists... 77%Reading package lists... 78%Reading package lists... 78%Reading package lists... 78%Reading package lists... 78%Reading package lists... 78%Reading package lists... 79%Reading package lists... 79%Reading package lists... 79%Reading package lists... 79%Reading package lists... 82%Reading package lists... 82%Reading package lists... 84%Reading package lists... 84%Reading package lists... 85%Reading package lists... 85%Reading package lists... 86%Reading package lists... 86%Reading package lists... 88%Reading package lists... 88%Reading package lists... 90%Reading package lists... 90%Reading package lists... 90%Reading package lists... 90%Reading package lists... 90%Reading package lists... 90%Reading package lists... 90%Reading package lists... 90%Reading package lists... 90%Reading package lists... 90%Reading package lists... 93%Reading package lists... 93%Reading package lists... 94%Reading package lists... 94%Reading package lists... 95%Reading package lists... 95%Reading package lists... 95%Reading package lists... 95%Reading package lists... 97%Reading package lists... 97%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%                             Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%                                Reading state information... 0%Reading state information... 0%                                [1m159 packages can be upgraded. Run 'apt list --upgradable' to see them.
+[0mReading package lists... 0%Reading package lists... 100%                              Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%                                Reading state information... 0%Reading state information... 0%                                Solving dependencies... 0%Solving dependencies... 10%                            Installing:
+[32m  iptables
+[0m
+Installing dependencies:
+[32m  libip4tc2  libnetfilter-conntrack3  libnftables1  nftables
+  libip6tc2  libnfnetlink0            libnftnl11
+[0m
+Suggested packages:
+  firewalld
+
+Summary:
+  Upgrading: 0, Installing: 8, Removing: 0, Not Upgrading: 159
+  Download size: 1031 kB
+  Space needed: 4399 kB / 1023 GB available
+
+[33m0% [Working][0m            Get:1 http://archive.ubuntu.com/ubuntu resolute/main amd64 libip4tc2 amd64 1.8.11-2ubuntu3 [24.2 kB]
+[33m0% [1 libip4tc2 4096 B/24.2 kB 17%][0m[33m                                   4% [Working][0m            Get:2 http://archive.ubuntu.com/ubuntu resolute/main amd64 libip6tc2 amd64 1.8.11-2ubuntu3 [24.4 kB]
+[33m4% [2 libip6tc2 738 B/24.4 kB 3%][0m[33m                                 9% [Waiting for headers][0m                        Get:3 http://archive.ubuntu.com/ubuntu resolute/main amd64 libnfnetlink0 amd64 1.0.2-3build1 [15.1 kB]
+[33m9% [3 libnfnetlink0 0 B/15.1 kB 0%][0m[33m                                   12% [Waiting for headers][0m                         Get:4 http://archive.ubuntu.com/ubuntu resolute/main amd64 libnetfilter-conntrack3 amd64 1.1.1-1 [47.5 kB]
+[33m12% [4 libnetfilter-conntrack3 739 B/47.5 kB 2%][0m[33m                                                19% [Waiting for headers][0m                         Get:5 http://archive.ubuntu.com/ubuntu resolute/main amd64 libnftnl11 amd64 1.3.1-1 [72.3 kB]
+[33m19% [5 libnftnl11 738 B/72.3 kB 1%][0m[33m                                   27% [Waiting for headers][0m                         Get:6 http://archive.ubuntu.com/ubuntu resolute/main amd64 iptables amd64 1.8.11-2ubuntu3 [381 kB]
+[33m27% [6 iptables 5929 B/381 kB 2%][0m[33m                                 59% [Waiting for headers][0m                         Get:7 http://archive.ubuntu.com/ubuntu resolute/main amd64 libnftables1 amd64 1.1.6-1 [390 kB]
+[33m60% [7 libnftables1 16.7 kB/390 kB 4%][0m[33m                                      92% [Waiting for headers][0m                         Get:8 http://archive.ubuntu.com/ubuntu resolute/main amd64 nftables amd64 1.1.6-1 [76.2 kB]
+[33m92% [8 nftables 736 B/76.2 kB 1%][0m[33m                                 100% [Working][0m              Fetched 1031 kB in 1s (1886 kB/s)
+
+7[0;40r8[1ASelecting previously unselected package libip4tc2:amd64.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 64757 files and directories currently installed.)
+Preparing to unpack .../0-libip4tc2_1.8.11-2ubuntu3_amd64.deb ...
+7[41;0f[42m[30mProgress: [  0%][49m[39m [                                                      ] 87[41;0f[42m[30mProgress: [  3%][49m[39m [█▋                                                    ] 8Unpacking libip4tc2:amd64 (1.8.11-2ubuntu3) ...
+7[41;0f[42m[30mProgress: [  6%][49m[39m [███▎                                                  ] 8Selecting previously unselected package libip6tc2:amd64.
+Preparing to unpack .../1-libip6tc2_1.8.11-2ubuntu3_amd64.deb ...
+7[41;0f[42m[30mProgress: [  9%][49m[39m [████▉                                                 ] 8Unpacking libip6tc2:amd64 (1.8.11-2ubuntu3) ...
+7[41;0f[42m[30mProgress: [ 12%][49m[39m [██████▌                                               ] 8Selecting previously unselected package libnfnetlink0:amd64.
+Preparing to unpack .../2-libnfnetlink0_1.0.2-3build1_amd64.deb ...
+7[41;0f[42m[30mProgress: [ 15%][49m[39m [████████▏                                             ] 8Unpacking libnfnetlink0:amd64 (1.0.2-3build1) ...
+7[41;0f[42m[30mProgress: [ 18%][49m[39m [█████████▊                                            ] 8Selecting previously unselected package libnetfilter-conntrack3:amd64.
+Preparing to unpack .../3-libnetfilter-conntrack3_1.1.1-1_amd64.deb ...
+7[41;0f[42m[30mProgress: [ 21%][49m[39m [███████████▍                                          ] 8Unpacking libnetfilter-conntrack3:amd64 (1.1.1-1) ...
+7[41;0f[42m[30mProgress: [ 24%][49m[39m [█████████████                                         ] 8Selecting previously unselected package libnftnl11:amd64.
+Preparing to unpack .../4-libnftnl11_1.3.1-1_amd64.deb ...
+7[41;0f[42m[30mProgress: [ 27%][49m[39m [██████████████▋                                       ] 8Unpacking libnftnl11:amd64 (1.3.1-1) ...
+7[41;0f[42m[30mProgress: [ 30%][49m[39m [████████████████▎                                     ] 8Selecting previously unselected package iptables.
+Preparing to unpack .../5-iptables_1.8.11-2ubuntu3_amd64.deb ...
+7[41;0f[42m[30mProgress: [ 33%][49m[39m [█████████████████▉                                    ] 8Unpacking iptables (1.8.11-2ubuntu3) ...
+7[41;0f[42m[30mProgress: [ 36%][49m[39m [███████████████████▋                                  ] 8Selecting previously unselected package libnftables1:amd64.
+Preparing to unpack .../6-libnftables1_1.1.6-1_amd64.deb ...
+7[41;0f[42m[30mProgress: [ 39%][49m[39m [█████████████████████▎                                ] 8Unpacking libnftables1:amd64 (1.1.6-1) ...
+7[41;0f[42m[30mProgress: [ 42%][49m[39m [██████████████████████▉                               ] 8Selecting previously unselected package nftables.
+Preparing to unpack .../7-nftables_1.1.6-1_amd64.deb ...
+7[41;0f[42m[30mProgress: [ 45%][49m[39m [████████████████████████▌                             ] 8Unpacking nftables (1.1.6-1) ...
+7[41;0f[42m[30mProgress: [ 48%][49m[39m [██████████████████████████▏                           ] 8Setting up libip4tc2:amd64 (1.8.11-2ubuntu3) ...
+7[41;0f[42m[30mProgress: [ 52%][49m[39m [███████████████████████████▊                          ] 87[41;0f[42m[30mProgress: [ 55%][49m[39m [█████████████████████████████▍                        ] 8Setting up libip6tc2:amd64 (1.8.11-2ubuntu3) ...
+7[41;0f[42m[30mProgress: [ 58%][49m[39m [███████████████████████████████                       ] 87[41;0f[42m[30mProgress: [ 61%][49m[39m [████████████████████████████████▋                     ] 8Setting up libnftnl11:amd64 (1.3.1-1) ...
+7[41;0f[42m[30mProgress: [ 64%][49m[39m [██████████████████████████████████▎                   ] 87[41;0f[42m[30mProgress: [ 67%][49m[39m [███████████████████████████████████▉                  ] 8Setting up libnfnetlink0:amd64 (1.0.2-3build1) ...
+7[41;0f[42m[30mProgress: [ 70%][49m[39m [█████████████████████████████████████▋                ] 87[41;0f[42m[30mProgress: [ 73%][49m[39m [███████████████████████████████████████▎              ] 8Setting up libnftables1:amd64 (1.1.6-1) ...
+7[41;0f[42m[30mProgress: [ 76%][49m[39m [████████████████████████████████████████▉             ] 87[41;0f[42m[30mProgress: [ 79%][49m[39m [██████████████████████████████████████████▌           ] 8Setting up nftables (1.1.6-1) ...
+7[41;0f[42m[30mProgress: [ 82%][49m[39m [████████████████████████████████████████████▏         ] 87[41;0f[42m[30mProgress: [ 85%][49m[39m [█████████████████████████████████████████████▊        ] 8Setting up libnetfilter-conntrack3:amd64 (1.1.1-1) ...
+7[41;0f[42m[30mProgress: [ 88%][49m[39m [███████████████████████████████████████████████▍      ] 87[41;0f[42m[30mProgress: [ 91%][49m[39m [█████████████████████████████████████████████████     ] 8Setting up iptables (1.8.11-2ubuntu3) ...
+7[41;0f[42m[30mProgress: [ 94%][49m[39m [██████████████████████████████████████████████████▋   ] 8update-alternatives: using /usr/sbin/iptables-legacy to provide /usr/sbin/iptables (iptables) in auto mode
+update-alternatives: using /usr/sbin/ip6tables-legacy to provide /usr/sbin/ip6tables (ip6tables) in auto mode
+update-alternatives: using /usr/sbin/iptables-nft to provide /usr/sbin/iptables (iptables) in auto mode
+update-alternatives: using /usr/sbin/ip6tables-nft to provide /usr/sbin/ip6tables (ip6tables) in auto mode
+update-alternatives: using /usr/sbin/arptables-nft to provide /usr/sbin/arptables (arptables) in auto mode
+update-alternatives: using /usr/sbin/ebtables-nft to provide /usr/sbin/ebtables (ebtables) in auto mode
+7[41;0f[42m[30mProgress: [ 97%][49m[39m [████████████████████████████████████████████████████▎ ] 8Processing triggers for man-db (2.13.1-1build1) ...
+Processing triggers for libc-bin (2.43-2ubuntu2.3) ...
+
+7[0;41r8[1A[J[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:29:30][0m [01;34m~/lab4[0m$ [7miptables --version[27miptables --version
+[?2004liptables v1.8.11 (nf_tables)
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:29:35][0m [01;34m~/lab4[0m$ [7msudo iptables-save > ~/[27m[7ml[27m[7mab4/iptables_backup.rules[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:29:35][0m [01;34m~/lab4[0m$ sudo iptables-save > ~/lab4/iptables_backup.rules
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:30:21][0m [01;34m~/lab4[0m$ [7msudo ip netns add pc2[27msudo ip netns add pc2
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:30:34][0m [01;34m~/lab4[0m$ [7msudo ip link add veth-p[27m[7mc[27m[7m1 type veth peer name pc2-eth0[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:30:34][0m [01;34m~/lab4[0m$ sudo ip link add veth-pc1 type veth peer name pc2-eth0
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:30:40][0m [01;34m~/lab4[0m$ [7msudo ip link set pc2-et[27m[7mh[27m[7m0 netns pc2[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:30:40][0m [01;34m~/lab4[0m$ sudo ip link set pc2-eth0 netns pc2
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:30:45][0m [01;34m~/lab4[0m$ [7msudo ip -n pc2 link set[27m[7m [27m[7mpc2-eth0 name eth0[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:30:45][0m [01;34m~/lab4[0m$ sudo ip -n pc2 link set pc2-eth0 name eth0
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:30:51][0m [01;34m~/lab4[0m$ [7msudo ip addr add 10.0.0[27m[7m.[27m[7m1/24 dev veth-pc1[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:30:51][0m [01;34m~/lab4[0m$ sudo ip addr add 10.0.0.1/24 dev veth-pc1
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:30:57][0m [01;34m~/lab4[0m$ [7msudo ip link set veth-p[27m[7mc[27m[7m1 up[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:30:57][0m [01;34m~/lab4[0m$ sudo ip link set veth-pc1 up
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:31:01][0m [01;34m~/lab4[0m$ [7msudo ip -n pc2 link set[27m[7m [27m[7mlo up[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:31:01][0m [01;34m~/lab4[0m$ sudo ip -n pc2 link set lo up
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:31:07][0m [01;34m~/lab4[0m$ [7msudo ip -n pc2 link set[27m[7m [27m[7meth0 up[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:31:07][0m [01;34m~/lab4[0m$ sudo ip -n pc2 link set eth0 up
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:31:12][0m [01;34m~/lab4[0m$ [7msudo mkdir -p /etc/netn[27m[7ms[27m[7m/pc2[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:31:12][0m [01;34m~/lab4[0m$ sudo mkdir -p /etc/netns/pc2
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:31:17][0m [01;34m~/lab4[0m$ [7mecho "nameserver 8.8.8.[27m[7m8[27m[7m" | sudo tee /etc/netns/pc2/resolv.conf[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:31:17][0m [01;34m~/lab4[0m$ echo "nameserver 8.8.8.8" | sudo tee /etc/netns/pc2/resolv.conf
+[?2004lnameserver 8.8.8.8
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:31:23][0m [01;34m~/lab4[0m$ [7mip -br addr show veth-p[27m[7mc[27m[7m1[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:31:23][0m [01;34m~/lab4[0m$ ip -br addr show veth-pc1
+[?2004l[1;36mveth-pc1@if13    [0m[1;32mUP             [0m[1;35m10.0.0.1[0m/24 [1;94mfe80::6443:8bff:fe0a:79c5[0m/64 
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:31:34][0m [01;34m~/lab4[0m$ [7msudo nano /etc/dhcp/dhc[27m[7mp[27m[7md.conf[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:31:34][0m [01;34m~/lab4[0m$ sudo nano /etc/dhcp/dhcpd.conf
+[?2004l[?2004h[?1049h[22;0;0t[1;41r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[39;49m(B[m[H[2J[39;32H(B[0;7m[ Reading... ](B[m[39;30H(B[0;7m[ Read 11 lines ](B[m[H(B[0;7m  GNU nano 8.7.1               /etc/dhcp/dhcpd.conf                         [1;75H(B[m[40d(B[0;7m^G(B[m Help[40;16H(B[0;7m^O(B[m Write Out   (B[0;7m^F(B[m Where Is    (B[0;7m^K(B[m Cut[40;61H(B[0;7m^T(B[m Execute[41d(B[0;7m^X(B[m Exit[41;16H(B[0;7m^R(B[m Read File   (B[0;7m^\(B[m Replace     (B[0;7m^U(B[m Paste[61G(B[0;7m^J(B[m Justify[2ddefault-lease-time 600;[3dmax-lease-time 7200;[4doption subnet-mask 255.0.0.0;[5doption broadcast-address 10.255.255.255;[6doption routers 10.0.0.1;[7doption domain-name-servers 192.168.1.1, 8.8.8.8;[8doption domain-name "mydomain.example";[10dsubnet 10.0.0.0 netmask 255.0.0.0 {[11drange 10.0.0.10 10.0.0.20;[12d}[2d[?12l[?25h[?25l[1;53H(B[0;7m*[75G(B[m[2;39r[39;1H
+[1;41r[38;1H[K[2d[?12l[?25h[?25l[2;39r[39;1H
+[1;41r[2;1H[?12l[?25h[?25l[2;39r[39;1H
+[1;41r[2;1H[?12l[?25h[?25l[2;39r[39;1H
+[1;41r[2;1H[?12l[?25h[?25l[2;39r[39;1H
+[1;41r[2;1H[?12l[?25h[?25l[2;39r[39;1H
+[1;41r[2;1H[?12l[?25h[?25l[2;39r[39;1H
+[1;41r[2;1H[?12l[?25h[?25l[2;39r[39;1H
+[1;41r[2;1H[?12l[?25h[?25l[2;39r[39;1H
+[1;41r[2;1H[?12l[?25h[?25l[2;39r[39;1H
+[1;41r[2;1H[?12l[?25h[?25l[K[?12l[?25h[?25l[39;29H(B[0;7m[ Nothing was cut ](B[m[?12l[?25h[2d[?25l[39;48H[?12l[?25h[2d[?25l[39;48H[?12l[?25h[2d[?25l[39;48H[?12l[?25h[2d[?25l[39;48H[?12l[?25h[2d[?25l[39;48H[?12l[?25h[2d[?25l[39;48H[?12l[?25h[2d[?25l[39;48H[?12l[?25h[2d[?25l[39;48H[?12l[?25h[2d[?25l[39;48H[?12l[?25h[2d[?25l[39;48H[?12l[?25h[2d[?25l[39;48H[?12l[?25h[2d[?25l[39;48H[?12l[?25h[2d[?25l[39;48H[?12l[?25h[2d[?25l[39;48H[?12l[?25h[2d[?25l[39;48H[?12l[?25h[2d[?25ldefault-lease-time 600;[3dmax-lease-time 7200;[4doption subnet-mask 255.255.255.0;[5doption broadcast-address 10.0.0.255;[6doption routers 10.0.0.1;[7doption domain-name-servers 8.8.8.8, 1.1.1.1;[8doption domain-name "mydomain.example";[10dsubnet 10.0.0.0 netmask 255.255.255.0 {[11drange 10.0.0.10 10.0.0.20;[12d}[39d[K[12d}[?12l[?25h[?25l[40;16H(B[0;7mM-D(B[m DOS Format (B[0;7mM-A(B[m Append     (B[0;7mM-B(B[m Backup File(B[0;7m^T(B[m Browse[K[41;2H(B[0;7mC(B[m Cancel[16G(B[0;7mM-M(B[m Mac Format (B[0;7mM-P(B[m Prepend    (B[0;7m^Q(B[m Discard buffer[K[40;70H[A(B[0;7mWrite to File: /etc/dhcp/dhcpd.conf                                         [39;36H(B[m[?12l[?25h[?25l[31G[1K (B[0;7m[ Writing... ](B[m[K[1;53H(B[0;7m [75G(B[m[39;30H(B[0;7m[ Wrote 11 lines ](B[m[40;16H(B[0;7m^O(B[m Write Out   (B[0;7m^F(B[m Where Is    (B[0;7m^K(B[m Cut         (B[0;7m^T(B[m Execute[41;2H(B[0;7mX(B[m Exit  [16G(B[0;7m^R(B[m Read File   (B[0;7m^\(B[m Replace     (B[0;7m^U(B[m Paste       (B[0;7m^J(B[m Justify[?12l[?25h[12d}[?25l[39d[J[41d[?12l[?25h[41;1H[?1049l[23;0;0t[?1l>[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:32:41][0m [01;34m~/lab4[0m$ [7mcat /etc/dhcp/dhcpd.con[27m[7mf[27m[7m [27m
+[7msudo pkill dhcpd[27m
+[7msudo touch /var/lib/dhcp/dhcpd.leases[27m
+[7msudo dhcpd -4 veth-pc1[27m
+[7mpgrep -a dhcpd[27m[A[A[A[A[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:32:41][0m [01;34m~/lab4[0m$ cat /etc/dhcp/dhcpd.conf
+sudo pkill dhcpd
+sudo touch /var/lib/dhcp/dhcpd.leases
+sudo dhcpd -4 veth-pc1
+pgrep -a dhcpd
+[?2004ldefault-lease-time 600;
+max-lease-time 7200;
+option subnet-mask 255.255.255.0;
+option broadcast-address 10.0.0.255;
+option routers 10.0.0.1;
+option domain-name-servers 8.8.8.8, 1.1.1.1;
+option domain-name "mydomain.example";
+
+subnet 10.0.0.0 netmask 255.255.255.0 {
+range 10.0.0.10 10.0.0.20;
+}
+Internet Systems Consortium DHCP Server 4.4.3-P1
+Copyright 2004-2022 Internet Systems Consortium.
+All rights reserved.
+For info, please visit https://www.isc.org/software/dhcp/
+Config file: /etc/dhcp/dhcpd.conf
+Database file: /var/lib/dhcp/dhcpd.leases
+PID file: /var/run/dhcpd.pid
+Wrote 0 leases to leases file.
+Listening on LPF/veth-pc1/66:43:8b:0a:79:c5/10.0.0.0/24
+Sending on   LPF/veth-pc1/66:43:8b:0a:79:c5/10.0.0.0/24
+Sending on   Socket/fallback/fallback-net
+12353 dhcpd -4 veth-pc1
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:32:47][0m [01;34m~/lab4[0m$ [7msudo ip netns exec pc2 [27m[7md[27m[7mhclient -v eth0[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:32:47][0m [01;34m~/lab4[0m$ sudo ip netns exec pc2 dhclient -v eth0
+[?2004lInternet Systems Consortium DHCP Client 4.4.3-P1
+Copyright 2004-2022 Internet Systems Consortium.
+All rights reserved.
+For info, please visit https://www.isc.org/software/dhcp/
+
+Listening on LPF/eth0/36:88:0e:7c:88:e3
+Sending on   LPF/eth0/36:88:0e:7c:88:e3
+Sending on   Socket/fallback
+xid: warning: no netdev with useable HWADDR found for seed's uniqueness enforcement
+xid: rand init seed (0x6b71f7ed) built using gethostid
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 3 (xid=0x7fac5b5b)
+DHCPOFFER of 10.0.0.10 from 10.0.0.1
+DHCPREQUEST for 10.0.0.10 on eth0 to 255.255.255.255 port 67 (xid=0x5b5bac7f)
+DHCPACK of 10.0.0.10 from 10.0.0.1 (xid=0x7fac5b5b)
+Setting LLMNR support level "yes" for "13", but the global support level is "no".
+Failed to set LLMNR configuration: Link 13 not known
+Failed to set MulticastDNS configuration: Link 13 not known
+Failed to set domain configuration: Link 13 not known
+Failed to set DNS configuration: Link 13 not known
+bound to 10.0.0.10 -- renewal in 272 seconds.
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:33:49][0m [01;34m~/lab4[0m$ [7msudo ip netns exec pc2 [27m[7mi[27m[7mp -4 addr show eth0 [27m
+[7msudo ip netns exec pc2 route -n[27m[A[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:33:49][0m [01;34m~/lab4[0m$ sudo ip netns exec pc2 ip -4 addr show eth0
+sudo ip netns exec pc2 route -n
+[?2004l13: [1;36meth0@if14: [0m<BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state [1;32mUP [0mgroup default qlen 1000 link-netnsid 0
+    inet [1;35m10.0.0.10[0m/24 brd [1;35m10.0.0.255 [0mscope global dynamic eth0
+       valid_lft 589sec preferred_lft 589sec
+Kernel IP routing table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+0.0.0.0         10.0.0.1        0.0.0.0         UG    0      0        0 eth0
+10.0.0.0        0.0.0.0         255.255.255.0   U     0      0        0 eth0
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:34:01][0m [01;34m~/lab4[0m$ [7msudo cat /var/lib/dhcp/[27m[7md[27m[7mhcpd.leases [27m
+[7msudo ip netns exec pc2 cat /etc/resolv.conf[27m[A[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:34:01][0m [01;34m~/lab4[0m$ sudo cat /var/lib/dhcp/dhcpd.leases
+sudo ip netns exec pc2 cat /etc/resolv.conf
+[?2004l# The format of this file is documented in the dhcpd.leases(5) manual page.
+# This lease file was written by isc-dhcp-4.4.3-P1
+
+# authoring-byte-order entry is generated, DO NOT DELETE
+authoring-byte-order little-endian;
+
+server-duid "\000\001\000\0012\241\243g\002\000\000\000\001\001";
+
+lease 10.0.0.10 {
+  starts 2 2026/12/01 16:33:49;
+  ends 2 2026/12/01 16:43:49;
+  cltt 2 2026/12/01 16:33:49;
+  binding state active;
+  next binding state free;
+  rewind binding state free;
+  hardware ethernet 36:88:0e:7c:88:e3;
+  client-hostname "DESKTOP-523JC61";
+}
+nameserver 8.8.8.8
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:34:25][0m [01;34m~/lab4[0m$ [7msudo ip netns exec pc2 [27m[7mp[27m[7ming -c 3 -W 1 8.8.8.8[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:34:25][0m [01;34m~/lab4[0m$ sudo ip netns exec pc2 ping -c 3 -W 1 8.8.8.8
+[?2004lPING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+
+--- 8.8.8.8 ping statistics ---
+3 packets transmitted, 0 received, 100% packet loss, time 2055ms
+
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:35:04][0m [01;34m~/lab4[0m$ [7msudo iptables -L[27m
+[7msudo iptables --table nat --list[27m
+[7msudo iptables --table nat -F[27m
+[7msudo iptables -t nat -L[27m[A[A[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:35:04][0m [01;34m~/lab4[0m$ sudo iptables -L
+sudo iptables --table nat --list
+sudo iptables --table nat -F
+sudo iptables -t nat -L
+[?2004lChain INPUT (policy ACCEPT)
+target     prot opt source               destination         
+
+Chain FORWARD (policy ACCEPT)
+target     prot opt source               destination         
+
+Chain OUTPUT (policy ACCEPT)
+target     prot opt source               destination         
+Chain PREROUTING (policy ACCEPT)
+target     prot opt source               destination         
+
+Chain INPUT (policy ACCEPT)
+target     prot opt source               destination         
+
+Chain OUTPUT (policy ACCEPT)
+target     prot opt source               destination         
+
+Chain POSTROUTING (policy ACCEPT)
+target     prot opt source               destination         
+Chain PREROUTING (policy ACCEPT)
+target     prot opt source               destination         
+
+Chain INPUT (policy ACCEPT)
+target     prot opt source               destination         
+
+Chain OUTPUT (policy ACCEPT)
+target     prot opt source               destination         
+
+Chain POSTROUTING (policy ACCEPT)
+target     prot opt source               destination         
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:36:42][0m [01;34m~/lab4[0m$ [7msudo sysctl -w net.ipv4[27m[7m.[27m[7mip_forward=1 [27m
+[7mcat /proc/sys/net/ipv4/ip_forward[27m
+[7mecho "net.ipv4.conf.all.forwarding=1" | sudo tee -a /etc/sysctl.conf[27m
+[7mgrep forwarding /etc/sysctl.conf[27m[A[A[A[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:36:42][0m [01;34m~/lab4[0m$ sudo sysctl -w net.ipv4.ip_forward=1
+cat /proc/sys/net/ipv4/ip_forward
+echo "net.ipv4.conf.all.forwarding=1" | sudo tee -a /etc/sysctl.conf
+grep forwarding /etc/sysctl.conf
+[?2004lnet.ipv4.ip_forward = 1
+1
+net.ipv4.conf.all.forwarding=1
+net.ipv4.conf.all.[01;31m[Kforwarding[m[K=1
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:37:31][0m [01;34m~/lab4[0m$ [7msudo iptables -t nat -A[27m[7m [27m[7mPOSTROUTING -o eth0 -s 10.0.0.0/24 -j MASQUERADE[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:37:31][0m [01;34m~/lab4[0m$ sudo iptables -t nat -A POSTROUTING -o eth0 -s 10.0.0.0/24 -j MASQUERADE
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:37:53][0m [01;34m~/lab4[0m$ [7msudo bash -c "iptables-[27m[7ms[27m[7mave > /etc/iptables.rules" [27m
+[7mcat /etc/iptables.rules[27m
+[7msudo iptables -t nat -F[27m
+[7msudo iptables -t nat -L POSTROUTING[27m
+[7msudo bash -c "iptables-restore < /etc/iptables.rules"[27m
+[7msudo iptables -t nat -L POSTROUTING[27m[A[A[A[A[A[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:37:53][0m [01;34m~/lab4[0m$ sudo bash -c "iptables-save > /etc/iptables.rules"
+cat /etc/iptables.rules
+sudo iptables -t nat -F
+sudo iptables -t nat -L POSTROUTING
+sudo bash -c "iptables-restore < /etc/iptables.rules"
+sudo iptables -t nat -L POSTROUTING
+[?2004l# Generated by iptables-save v1.8.11 (nf_tables) on Tue Dec  1 18:38:05 2026
+*nat
+:PREROUTING ACCEPT [0:0]
+:INPUT ACCEPT [0:0]
+:OUTPUT ACCEPT [0:0]
+:POSTROUTING ACCEPT [0:0]
+-A POSTROUTING -s 10.0.0.0/24 -o eth0 -j MASQUERADE
+COMMIT
+# Completed on Tue Dec  1 18:38:05 2026
+Chain POSTROUTING (policy ACCEPT)
+target     prot opt source               destination         
+Chain POSTROUTING (policy ACCEPT)
+target     prot opt source               destination         
+MASQUERADE  all  --  user.local.bbn/24    anywhere            
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:38:05][0m [01;34m~/lab4[0m$ [7msudo iptables --table n[27m[7ma[27m[7mt --list[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:38:05][0m [01;34m~/lab4[0m$ sudo iptables --table nat --list
+[?2004lChain PREROUTING (policy ACCEPT)
+target     prot opt source               destination         
+
+Chain INPUT (policy ACCEPT)
+target     prot opt source               destination         
+
+Chain OUTPUT (policy ACCEPT)
+target     prot opt source               destination         
+
+Chain POSTROUTING (policy ACCEPT)
+target     prot opt source               destination         
+MASQUERADE  all  --  user.local.bbn/24    anywhere            
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:38:21][0m [01;34m~/lab4[0m$ [7msudo wireshark &[27msudo wireshark &
+[?2004l[1] 12553
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:41:08][0m [01;34m~/lab4[0m$  ** (wireshark:12556) 18:41:24.346013 [Capture [36mMESSAGE[0m] -- Capture Start ...
+ ** (wireshark:12556) 18:41:24.381325 [Capture [36mMESSAGE[0m] -- Capture started
+ ** (wireshark:12556) 18:41:24.381435 [Capture [36mMESSAGE[0m] -- File: "/tmp/wireshark_veth-pc1AHLIZ3.pcapng"
+[7msudo ip netns exec pc2 [27m[7mp[27m[7ming -c 4 google.com[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:41:08][0m [01;34m~/lab4[0m$ sudo ip netns exec pc2 ping -c 4 google.com
+[?2004lPING google.com (142.251.98.113) 56(84) bytes of data.
+64 bytes from nt-in-f113.1e100.net (142.251.98.113): icmp_seq=1 ttl=108 time=37.0 ms
+64 bytes from nt-in-f113.1e100.net (142.251.98.113): icmp_seq=2 ttl=108 time=38.2 ms
+64 bytes from nt-in-f113.1e100.net (142.251.98.113): icmp_seq=3 ttl=108 time=36.1 ms
+64 bytes from nt-in-f113.1e100.net (142.251.98.113): icmp_seq=4 ttl=108 time=37.5 ms
+
+--- google.com ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3004ms
+rtt min/avg/max/mdev = 36.121/37.195/38.195/0.755 ms
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:41:44][0m [01;34m~/lab4[0m$  ** (wireshark:12556) 18:42:04.480749 [Capture [36mMESSAGE[0m] -- Capture Stop ...
+ ** (wireshark:12556) 18:42:04.512499 [Capture [36mMESSAGE[0m] -- Capture stopped.
+ ** (wireshark:12556) 18:43:20.931478 [Capture [36mMESSAGE[0m] -- Capture Start ...
+ ** (wireshark:12556) 18:43:20.980682 [Capture [36mMESSAGE[0m] -- Capture started
+ ** (wireshark:12556) 18:43:20.980785 [Capture [36mMESSAGE[0m] -- File: "/tmp/wireshark_veth-pc1WI62Y3.pcapng"
+ ** (wireshark:12556) 18:45:57.219506 [Capture [36mMESSAGE[0m] -- Capture Stop ...
+ ** (wireshark:12556) 18:45:57.252749 [Capture [36mMESSAGE[0m] -- Capture stopped.
+ ** (wireshark:12556) 18:46:12.711151 [Capture [36mMESSAGE[0m] -- Capture Start ...
+ ** (wireshark:12556) 18:46:12.752416 [Capture [36mMESSAGE[0m] -- Capture started
+ ** (wireshark:12556) 18:46:12.752506 [Capture [36mMESSAGE[0m] -- File: "/tmp/wireshark_eth0QFKAZ3.pcapng"
+
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:47:29][0m [01;34m~/lab4[0m$ [7msudo ip netns exec pc2 [27m[7mp[27m[7ming -c 4 google.com[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:47:29][0m [01;34m~/lab4[0m$ sudo ip netns exec pc2 ping -c 4 google.com
+[?2004lPING google.com (142.251.98.101) 56(84) bytes of data.
+64 bytes from nt-in-f101.1e100.net (142.251.98.101): icmp_seq=1 ttl=107 time=35.7 ms
+64 bytes from nt-in-f101.1e100.net (142.251.98.101): icmp_seq=2 ttl=107 time=35.1 ms
+64 bytes from nt-in-f101.1e100.net (142.251.98.101): icmp_seq=3 ttl=107 time=35.4 ms
+64 bytes from nt-in-f101.1e100.net (142.251.98.101): icmp_seq=4 ttl=107 time=35.9 ms
+
+--- google.com ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3004ms
+rtt min/avg/max/mdev = 35.052/35.482/35.852/0.306 ms
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:47:51][0m [01;34m~/lab4[0m$  ** (wireshark:12556) 18:47:54.774271 [Capture [36mMESSAGE[0m] -- Capture Stop ...
+ ** (wireshark:12556) 18:47:54.812771 [Capture [36mMESSAGE[0m] -- Capture stopped.
+ ** (wireshark:12556) 18:50:10.942700 [Capture [36mMESSAGE[0m] -- Capture Start ...
+ ** (wireshark:12556) 18:50:10.991836 [Capture [36mMESSAGE[0m] -- Capture started
+ ** (wireshark:12556) 18:50:10.991961 [Capture [36mMESSAGE[0m] -- File: "/tmp/wireshark_eth0PBX2Y3.pcapng"
+ ** (wireshark:12556) 18:50:12.463687 [Capture [36mMESSAGE[0m] -- Capture Stop ...
+ ** (wireshark:12556) 18:50:12.504376 [Capture [36mMESSAGE[0m] -- Capture stopped.
+ ** (wireshark:12556) 18:50:19.649715 [Capture [36mMESSAGE[0m] -- Capture Start ...
+ ** (wireshark:12556) 18:50:19.692447 [Capture [36mMESSAGE[0m] -- Capture started
+ ** (wireshark:12556) 18:50:19.692537 [Capture [36mMESSAGE[0m] -- File: "/tmp/wireshark_veth-pc11P38Y3.pcapng"
+
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:50:32][0m [01;34m~/lab4[0m$ [7mping -c 2 10.0.0.10[27m
+[7msudo ip netns exec pc2 ping -c 2 10.0.0.1[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:50:32][0m [01;34m~/lab4[0m$ ping -c 2 10.0.0.10
+sudo ip netns exec pc2 ping -c 2 10.0.0.1
+[?2004lPING 10.0.0.10 (10.0.0.10) 56(84) bytes of data.
+64 bytes from 10.0.0.10: icmp_seq=1 ttl=64 time=0.149 ms
+64 bytes from 10.0.0.10: icmp_seq=2 ttl=64 time=0.073 ms
+
+--- 10.0.0.10 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1011ms
+rtt min/avg/max/mdev = 0.073/0.111/0.149/0.038 ms
+PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.
+64 bytes from 10.0.0.1: icmp_seq=1 ttl=64 time=0.135 ms
+64 bytes from 10.0.0.1: icmp_seq=2 ttl=64 time=0.099 ms
+
+--- 10.0.0.1 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1008ms
+rtt min/avg/max/mdev = 0.099/0.117/0.135/0.018 ms
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:50:36][0m [01;34m~/lab4[0m$  ** (wireshark:12556) 18:50:54.299738 [Capture [36mMESSAGE[0m] -- Capture Stop ...
+ ** (wireshark:12556) 18:50:54.340450 [Capture [36mMESSAGE[0m] -- Capture stopped.
+
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:51:11][0m [01;34m~/lab4[0m$ [7mping -c 3 google.com[27m
+[7mroute -n[27m
+[7msudo ip netns exec pc2 route -n[27m[A[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:51:11][0m [01;34m~/lab4[0m$ ping -c 3 google.com
+route -n
+sudo ip netns exec pc2 route -n
+[?2004lPING google.com (142.250.120.101) 56(84) bytes of data.
+64 bytes from zo-in-f101.1e100.net (142.250.120.101): icmp_seq=1 ttl=108 time=37.8 ms
+64 bytes from zo-in-f101.1e100.net (142.250.120.101): icmp_seq=2 ttl=108 time=37.8 ms
+64 bytes from zo-in-f101.1e100.net (142.250.120.101): icmp_seq=3 ttl=108 time=40.2 ms
+
+--- google.com ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2003ms
+rtt min/avg/max/mdev = 37.803/38.632/40.248/1.142 ms
+Kernel IP routing table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+0.0.0.0         172.29.96.1     0.0.0.0         UG    0      0        0 eth0
+10.0.0.0        0.0.0.0         255.255.255.0   U     0      0        0 veth-pc1
+172.29.96.0     0.0.0.0         255.255.240.0   U     0      0        0 eth0
+Kernel IP routing table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+0.0.0.0         10.0.0.1        0.0.0.0         UG    0      0        0 eth0
+10.0.0.0        0.0.0.0         255.255.255.0   U     0      0        0 eth0
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:51:15][0m [01;34m~/lab4[0m$ [7mcat /etc/dhcp/dhcpd.con[27m[7mf[27m[7m [27m
+[7mpgrep -a dhcpd[27m
+[7msudo iptables -t nat -L -n -v[27m[A[A[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:51:15][0m [01;34m~/lab4[0m$ cat /etc/dhcp/dhcpd.conf
+pgrep -a dhcpd
+sudo iptables -t nat -L -n -v
+[?2004ldefault-lease-time 600;
+max-lease-time 7200;
+option subnet-mask 255.255.255.0;
+option broadcast-address 10.0.0.255;
+option routers 10.0.0.1;
+option domain-name-servers 8.8.8.8, 1.1.1.1;
+option domain-name "mydomain.example";
+
+subnet 10.0.0.0 netmask 255.255.255.0 {
+range 10.0.0.10 10.0.0.20;
+}
+12353 dhcpd -4 veth-pc1
+Chain PREROUTING (policy ACCEPT 47 packets, 7056 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+
+Chain INPUT (policy ACCEPT 5 packets, 1146 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+
+Chain OUTPUT (policy ACCEPT 41 packets, 7836 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+
+Chain POSTROUTING (policy ACCEPT 41 packets, 7836 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+    6   426 MASQUERADE  all  --  *      eth0    10.0.0.0/24          0.0.0.0/0           
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:51:28][0m [01;34m~/lab4[0m$ [7msudo ip netns exec pc2 [27m[7mp[27m[7ming -c 3 8.8.8.8 [27m
+[7msudo ip netns exec pc2 traceroute -n -m 5 8.8.8.8[27m[A[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:51:28][0m [01;34m~/lab4[0m$ sudo ip netns exec pc2 ping -c 3 8.8.8.8
+sudo ip netns exec pc2 traceroute -n -m 5 8.8.8.8
+[?2004lPING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=115 time=24.2 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=115 time=25.6 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=115 time=24.9 ms
+
+--- 8.8.8.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2003ms
+rtt min/avg/max/mdev = 24.197/24.928/25.646/0.591 ms
+traceroute to 8.8.8.8 (8.8.8.8), 5 hops max, 60 byte packets
+ 1  10.0.0.1  0.164 ms  0.013 ms  0.013 ms
+ 2  172.29.96.1  0.426 ms  0.340 ms  0.265 ms
+ 3  192.168.0.1  1.575 ms  3.310 ms  2.540 ms
+ 4  * * *
+ 5  * * *
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:51:49][0m [01;34m~/lab4[0m$ [7msudo ip netns exec pc2 [27m[7md[27m[7mhclient -r eth0 [27m
+[7msudo ip netns exec pc2 dhclient -v eth0[27m[A[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:51:49][0m [01;34m~/lab4[0m$ sudo ip netns exec pc2 dhclient -r eth0
+sudo ip netns exec pc2 dhclient -v eth0
+[?2004lKilled old client process
+Failed to revert interface configuration: Link 13 not known
+Internet Systems Consortium DHCP Client 4.4.3-P1
+Copyright 2004-2022 Internet Systems Consortium.
+All rights reserved.
+For info, please visit https://www.isc.org/software/dhcp/
+
+Listening on LPF/eth0/36:88:0e:7c:88:e3
+Sending on   LPF/eth0/36:88:0e:7c:88:e3
+Sending on   Socket/fallback
+xid: warning: no netdev with useable HWADDR found for seed's uniqueness enforcement
+xid: rand init seed (0x6b71fa39) built using gethostid
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 3 (xid=0x2a713938)
+DHCPOFFER of 10.0.0.10 from 10.0.0.1
+DHCPREQUEST for 10.0.0.10 on eth0 to 255.255.255.255 port 67 (xid=0x3839712a)
+DHCPACK of 10.0.0.10 from 10.0.0.1 (xid=0x2a713938)
+Setting LLMNR support level "yes" for "13", but the global support level is "no".
+Failed to set LLMNR configuration: Link 13 not known
+Failed to set MulticastDNS configuration: Link 13 not known
+Failed to set domain configuration: Link 13 not known
+Failed to set DNS configuration: Link 13 not known
+bound to 10.0.0.10 -- renewal in 278 seconds.
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:52:08][0m [01;34m~/lab4[0m$ [7msudo sysctl -w net.ipv4[27m[7m.[27m[7mip_forward=0 [27m
+[7msudo ip netns exec pc2 ping -c 3 -W 1 8.8.8.8[27m
+[7msudo sysctl -w net.ipv4.ip_forward=1[27m
+[7msudo ip netns exec pc2 ping -c 2 8.8.8.8[27m[A[A[A[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:52:08][0m [01;34m~/lab4[0m$ sudo sysctl -w net.ipv4.ip_forward=0
+sudo ip netns exec pc2 ping -c 3 -W 1 8.8.8.8
+sudo sysctl -w net.ipv4.ip_forward=1
+sudo ip netns exec pc2 ping -c 2 8.8.8.8
+[?2004lnet.ipv4.ip_forward = 0
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+
+--- 8.8.8.8 ping statistics ---
+3 packets transmitted, 0 received, 100% packet loss, time 2053ms
+
+net.ipv4.ip_forward = 1
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=115 time=25.4 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=115 time=26.3 ms
+
+--- 8.8.8.8 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1002ms
+rtt min/avg/max/mdev = 25.376/25.843/26.311/0.467 ms
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:52:27][0m [01;34m~/lab4[0m$  ** (wireshark:12556) 18:53:21.943474 [Capture [36mMESSAGE[0m] -- Capture Start ...
+ ** (wireshark:12556) 18:53:21.994729 [Capture [36mMESSAGE[0m] -- Capture started
+ ** (wireshark:12556) 18:53:21.994849 [Capture [36mMESSAGE[0m] -- File: "/tmp/wireshark_veth-pc1KWJ5Y3.pcapng"
+ ** (wireshark:12556) 18:53:24.318346 [Capture [36mMESSAGE[0m] -- Capture Stop ...
+ ** (wireshark:12556) 18:53:24.348793 [Capture [36mMESSAGE[0m] -- Capture stopped.
+ ** (wireshark:12556) 18:53:27.925883 [Capture [36mMESSAGE[0m] -- Capture Start ...
+ ** (wireshark:12556) 18:53:27.952936 [Capture [36mMESSAGE[0m] -- Capture started
+ ** (wireshark:12556) 18:53:27.953019 [Capture [36mMESSAGE[0m] -- File: "/tmp/wireshark_eth0TUI3Y3.pcapng"
+[7msudo iptables -t nat -F[27m[7m [27m[7mPOSTROUTING [27m
+[7msudo ip netns exec pc2 ping -c 3 -W 1 8.8.8.8[27m[A[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:52:27][0m [01;34m~/lab4[0m$ sudo iptables -t nat -F POSTROUTING
+sudo ip netns exec pc2 ping -c 3 -W 1 8.8.8.8
+[?2004lPING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+
+--- 8.8.8.8 ping statistics ---
+3 packets transmitted, 0 received, 100% packet loss, time 2054ms
+
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:53:42][0m [01;34m~/lab4[0m$ [7mip link show wlp2s0[27m
+[7msudo iptables -t nat -A POSTROUTING -o wlp2s0 -s 10.0.0.0/24 -j MASQUERADE; [27m[7me[27m[7mcho exit code: $? [27m
+[7msudo ip netns exec pc2 ping -c 3 -W 1 8.8.8.8[27m
+[7msudo iptables -t nat -L POSTROUTING -n -v[27m
+[7msudo iptables -t nat -F POSTROUTING[27m
+[7msudo iptables -t nat -A POSTROUTING -o eth0 -s 10.0.0.0/24 -j MASQUERADE[27m[A[A[A[A[A[Aip link show wlp2s0
+sudo iptables -t nat -A POSTROUTING -o wlp2s0 -s 10.0.0.0/24 -j MASQUERADE; echo exit code: $?
+sudo ip netns exec pc2 ping -c 3 -W 1 8.8.8.8
+sudo iptables -t nat -L POSTROUTING -n -v
+sudo iptables -t nat -F POSTROUTING
+sudo iptables -t nat -A POSTROUTING -o eth0 -s 10.0.0.0/24 -j MASQUERADE
+[?2004lDevice "wlp2s0" does not exist.
+exit code: 0
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+
+--- 8.8.8.8 ping statistics ---
+3 packets transmitted, 0 received, 100% packet loss, time 2033ms
+
+Chain POSTROUTING (policy ACCEPT 45 packets, 8568 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+    0     0 MASQUERADE  all  --  *      wlp2s0  10.0.0.0/24          0.0.0.0/0           
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:54:17][0m [01;34m~/lab4[0m$ [7msudo nano /etc/dhcp/dhc[27m[7mp[27m[7md.conf[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:54:17][0m [01;34m~/lab4[0m$ sudo nano /etc/dhcp/dhcpd.conf
+[?2004l[?2004h[?1049h[22;0;0t[1;41r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[39;49m(B[m[H[2J[39;32H(B[0;7m[ Reading... ](B[m[39;30H(B[0;7m[ Read 11 lines ](B[m[H(B[0;7m  GNU nano 8.7.1               /etc/dhcp/dhcpd.conf                         [1;75H(B[m[40d(B[0;7m^G(B[m Help[40;16H(B[0;7m^O(B[m Write Out   (B[0;7m^F(B[m Where Is    (B[0;7m^K(B[m Cut[40;61H(B[0;7m^T(B[m Execute[41d(B[0;7m^X(B[m Exit[41;16H(B[0;7m^R(B[m Read File   (B[0;7m^\(B[m Replace     (B[0;7m^U(B[m Paste[61G(B[0;7m^J(B[m Justify[2ddefault-lease-time 600;[3dmax-lease-time 7200;[4doption subnet-mask 255.255.255.0;[5doption broadcast-address 10.0.0.255;[6doption routers 10.0.0.1;[7doption domain-name-servers 8.8.8.8, 1.1.1.1;[8doption domain-name "mydomain.example";[10dsubnet 10.0.0.0 netmask 255.255.255.0 {[11drange 10.0.0.10 10.0.0.20;[12d}[2d[?12l[?25h[?25l[?12l[?25h[3d[?25l[?12l[?25h[4d[?25l[?12l[?25h[5d[?25l[?12l[?25h[6d[?25l[?12l[?25h[7d[?25l[?12l[?25ho[?25l[?12l[?25hp[?25l[?12l[?25ht[?25l[?12l[?25hi[?25l[?12l[?25ho[?25l[?12l[?25hn[?25l[?12l[?25h [?25l[?12l[?25hd[?25l[?12l[?25ho[?25l[?12l[?25hm[?25l[?12l[?25ha[?25l[?12l[?25hi[?25l[?12l[?25hn[?25l[?12l[?25h-[?25l[39d[K[?12l[?25h[7;16H[?25l[?12l[?25ha[?25l[?12l[?25hm[?25l[?12l[?25he[?25l[?12l[?25h-[?25l[?12l[?25hs[?25l[?12l[?25he[?25l[?12l[?25hr[?25l[?12l[?25hv[?25l[?12l[?25he[?25l[?12l[?25hr[?25l[?12l[?25hs[?25l[?12l[?25h [?25l[?12l[?25h8[?25l[?12l[?25h.[?25l[?12l[?25h8[?25l[?12l[?25h.[?25l[?12l[?25h8[?25l[?12l[?25h.[?25l[?12l[?25h8[?25l[?12l[?25h,[?25l[?12l[?25h [?25l[?12l[?25h1[?25l[?12l[?25h.[?25l[?12l[?25h1[?25l[?12l[?25h.[?25l[?12l[?25h1[?25l[?12l[?25h.[?25l[?12l[?25h1[?25l[1;53H(B[0;7m*[75G(B[m[?12l[?25h[7;43H;[K[?25l[?12l[?25h;[K[?25l[?12l[?25h;[K[?25l[?12l[?25h;[K[?25l[?12l[?25h;[K[?25l[?12l[?25h;[K[?25l[?12l[?25h;[K[?25l[?12l[?25h;[K[?25l[?12l[?25h;[K[?25l[?12l[?25h;[K[?25l[?12l[?25h;[K[?25l[?12l[?25h;[K[?25l[?12l[?25h;[K[?25l[?12l[?25h;[K[?25l[?12l[?25h;[K[?25l[?12l[?25h;[K[?25l[?12l[?25h1;[?25l[?12l[?25h0;[?25l[?12l[?25hю;[?25l[?12l[?25h;[K[?25l[?12l[?25h.;[?25l[?12l[?25h0;[?25l[?12l[?25h.;[?25l[?12l[?25h0;[?25l[?12l[?25h.;[?25l[?12l[?25h5;[?25l[?12l[?25h3;[?25l[40;16H(B[0;7mM-D(B[m DOS Format (B[0;7mM-A(B[m Append     (B[0;7mM-B(B[m Backup File(B[0;7m^T(B[m Browse[K[41;2H(B[0;7mC(B[m Cancel[16G(B[0;7mM-M(B[m Mac Format (B[0;7mM-P(B[m Prepend    (B[0;7m^Q(B[m Discard buffer[K[40;70H[A(B[0;7mWrite to File: /etc/dhcp/dhcpd.conf                                         [39;36H(B[m[?12l[?25h[?25l[31G[1K (B[0;7m[ Writing... ](B[m[K[1;53H(B[0;7m [75G(B[m[39;30H(B[0;7m[ Wrote 11 lines ](B[m[40;16H(B[0;7m^O(B[m Write Out   (B[0;7m^F(B[m Where Is    (B[0;7m^K(B[m Cut         (B[0;7m^T(B[m Execute[41;2H(B[0;7mX(B[m Exit  [16G(B[0;7m^R(B[m Read File   (B[0;7m^\(B[m Replace     (B[0;7m^U(B[m Paste       (B[0;7m^J(B[m Justify[?12l[?25h[7;37H[?25l[39d[J[41d[?12l[?25h[41;1H[?1049l[23;0;0t[?1l>[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:56:06][0m [01;34m~/lab4[0m$ [7msudo pkill dhcpd; sudo [27m[7md[27m[7mhcpd -4 veth-pc1 [27m
+[7msudo ip netns exec pc2 dhclient -r eth0[27m
+[7msudo ip netns exec pc2 dhclient -v eth0[27m
+[7msudo grep domain-name-servers /var/lib/dhcp/dhclient.leases | tail -1[27m
+[7mecho "nameserver 10.0.0.53" | sudo tee /etc/netns/pc2/resolv.conf[27m
+[7msudo ip netns exec pc2 ping -c 2 8.8.8.8[27m
+[7msudo ip netns exec pc2 ping -c 2 google.com[27m[A[A[A[A[A[A[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 18:56:06][0m [01;34m~/lab4[0m$ sudo pkill dhcpd; sudo dhcpd -4 veth-pc1
+sudo ip netns exec pc2 dhclient -r eth0
+sudo ip netns exec pc2 dhclient -v eth0
+sudo grep domain-name-servers /var/lib/dhcp/dhclient.leases | tail -1
+echo "nameserver 10.0.0.53" | sudo tee /etc/netns/pc2/resolv.conf
+sudo ip netns exec pc2 ping -c 2 8.8.8.8
+sudo ip netns exec pc2 ping -c 2 google.com
+[?2004lInternet Systems Consortium DHCP Server 4.4.3-P1
+Copyright 2004-2022 Internet Systems Consortium.
+All rights reserved.
+For info, please visit https://www.isc.org/software/dhcp/
+Config file: /etc/dhcp/dhcpd.conf
+Database file: /var/lib/dhcp/dhcpd.leases
+PID file: /var/run/dhcpd.pid
+There's already a DHCP server running.
+
+If you think you have received this message due to a bug rather
+than a configuration issue please read the section on submitting
+bugs on either our web page at www.isc.org or in the README file
+before submitting a bug.  These pages explain the proper
+process and the information we find helpful for debugging.
+
+exiting.
+Killed old client process
+Failed to revert interface configuration: Link 13 not known
+Internet Systems Consortium DHCP Client 4.4.3-P1
+Copyright 2004-2022 Internet Systems Consortium.
+All rights reserved.
+For info, please visit https://www.isc.org/software/dhcp/
+
+Listening on LPF/eth0/36:88:0e:7c:88:e3
+Sending on   LPF/eth0/36:88:0e:7c:88:e3
+Sending on   Socket/fallback
+xid: warning: no netdev with useable HWADDR found for seed's uniqueness enforcement
+xid: rand init seed (0x6b71fd3a) built using gethostid
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 3 (xid=0xa91f6c44)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 3 (xid=0xa91f6c44)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 3 (xid=0xa91f6c44)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 6 (xid=0xa91f6c44)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 13 (xid=0xa91f6c44)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 16 (xid=0xa91f6c44)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 7 (xid=0xa91f6c44)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 12 (xid=0xa91f6c44)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 13 (xid=0xa91f6c44)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 16 (xid=0xa91f6c44)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 16 (xid=0xa91f6c44)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 9 (xid=0xa91f6c44)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 13 (xid=0xa91f6c44)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 20 (xid=0xa91f6c44)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 16 (xid=0xa91f6c44)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 7 (xid=0xa91f6c44)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 8 (xid=0xa91f6c44)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 14 (xid=0xa91f6c44)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 19 (xid=0xa91f6c44)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 17 (xid=0xa91f6c44)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 11 (xid=0xa91f6c44)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 13 (xid=0xa91f6c44)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 15 (xid=0xa91f6c44)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 9 (xid=0xa91f6c44)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 9 (xid=0xa91f6c44)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 11 (xid=0xa91f6c44)
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 2 (xid=0xa91f6c44)
+No DHCPOFFERS received.
+No working leases in persistent database - sleeping.
+  option domain-name-servers 8.8.8.8,1.1.1.1;
+nameserver 10.0.0.53
+ping: connect: Network is unreachable
+ping: google.com: Temporary failure in name resolution
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:01:28][0m [01;34m~/lab4[0m$ [7msudo pkill dhcpd[27msudo pkill dhcpd
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:37:46][0m [01;34m~/lab4[0m$ [7msleep 2[27msleep 2
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:37:54][0m [01;34m~/lab4[0m$ [7mpgrep -a dhcpd[27mpgrep -a dhcpd
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:37:56][0m [01;34m~/lab4[0m$ [7msudo dhcpd -4 veth-pc1[27msudo dhcpd -4 veth-pc1
+[?2004lInternet Systems Consortium DHCP Server 4.4.3-P1
+Copyright 2004-2022 Internet Systems Consortium.
+All rights reserved.
+For info, please visit https://www.isc.org/software/dhcp/
+Config file: /etc/dhcp/dhcpd.conf
+Database file: /var/lib/dhcp/dhcpd.leases
+PID file: /var/run/dhcpd.pid
+Wrote 1 leases to leases file.
+Listening on LPF/veth-pc1/66:43:8b:0a:79:c5/10.0.0.0/24
+Sending on   LPF/veth-pc1/66:43:8b:0a:79:c5/10.0.0.0/24
+Sending on   Socket/fallback/fallback-net
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:38:02][0m [01;34m~/lab4[0m$ [7msudo ip netns exec pc2 [27m[7md[27m[7mhclient -v eth0[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:38:02][0m [01;34m~/lab4[0m$ sudo ip netns exec pc2 dhclient -v eth0
+[?2004lInternet Systems Consortium DHCP Client 4.4.3-P1
+Copyright 2004-2022 Internet Systems Consortium.
+All rights reserved.
+For info, please visit https://www.isc.org/software/dhcp/
+
+Listening on LPF/eth0/36:88:0e:7c:88:e3
+Sending on   LPF/eth0/36:88:0e:7c:88:e3
+Sending on   Socket/fallback
+xid: warning: no netdev with useable HWADDR found for seed's uniqueness enforcement
+xid: rand init seed (0x6b700715) built using gethostid
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 3 (xid=0x9ccd416)
+DHCPOFFER of 10.0.0.10 from 10.0.0.1
+DHCPREQUEST for 10.0.0.10 on eth0 to 255.255.255.255 port 67 (xid=0x16d4cc09)
+DHCPACK of 10.0.0.10 from 10.0.0.1 (xid=0x9ccd416)
+Setting LLMNR support level "yes" for "13", but the global support level is "no".
+Failed to set LLMNR configuration: Link 13 not known
+Failed to set MulticastDNS configuration: Link 13 not known
+Failed to set domain configuration: Link 13 not known
+Failed to set DNS configuration: Link 13 not known
+bound to 10.0.0.10 -- renewal in 240 seconds.
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:38:29][0m [01;34m~/lab4[0m$ [7msudo grep domain-name-s[27m[7me[27m[7mrvers /var/lib/dhcp/dhclient.leases | tail -1[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:38:29][0m [01;34m~/lab4[0m$ sudo grep domain-name-servers /var/lib/dhcp/dhclient.leases | tail -1
+[?2004l  option domain-name-servers 10.0.0.53;
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:38:48][0m [01;34m~/lab4[0m$ [7msudo ip netns exec pc2 [27m[7mp[27m[7ming -c 2 8.8.8.8[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:38:48][0m [01;34m~/lab4[0m$ sudo ip netns exec pc2 ping -c 2 8.8.8.8
+[?2004lPING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=115 time=23.4 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=115 time=25.3 ms
+
+--- 8.8.8.8 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1002ms
+rtt min/avg/max/mdev = 23.404/24.329/25.255/0.925 ms
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:38:55][0m [01;34m~/lab4[0m$ [7msudo ip netns exec pc2 [27m[7mp[27m[7ming -c 2 google.com[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:38:55][0m [01;34m~/lab4[0m$ sudo ip netns exec pc2 ping -c 2 google.com
+[?2004lping: google.com: Temporary failure in name resolution
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:39:12][0m [01;34m~/lab4[0m$ [7msudo nano /etc/dhcp/dhc[27m[7mp[27m[7md.conf[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:39:12][0m [01;34m~/lab4[0m$ sudo nano /etc/dhcp/dhcpd.conf
+[?2004l[?2004h[?1049h[22;0;0t[1;41r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[39;49m(B[m[H[2J[39;32H(B[0;7m[ Reading... ](B[m[39;30H(B[0;7m[ Read 11 lines ](B[m[H(B[0;7m  GNU nano 8.7.1               /etc/dhcp/dhcpd.conf                         [1;75H(B[m[40d(B[0;7m^G(B[m Help[40;16H(B[0;7m^O(B[m Write Out   (B[0;7m^F(B[m Where Is    (B[0;7m^K(B[m Cut[40;61H(B[0;7m^T(B[m Execute[41d(B[0;7m^X(B[m Exit[41;16H(B[0;7m^R(B[m Read File   (B[0;7m^\(B[m Replace     (B[0;7m^U(B[m Paste[61G(B[0;7m^J(B[m Justify[2ddefault-lease-time 600;[3dmax-lease-time 7200;[4doption subnet-mask 255.255.255.0;[5doption broadcast-address 10.0.0.255;[6doption routers 10.0.0.1;[7doption domain-name-servers 10.0.0.53;[8doption domain-name "mydomain.example";[10dsubnet 10.0.0.0 netmask 255.255.255.0 {[11drange 10.0.0.10 10.0.0.20;[12d}[2d[?12l[?25h[?25l[?12l[?25h[3d[?25l[?12l[?25h[4d[?25l[?12l[?25h[5d[?25l[?12l[?25h[6d[?25l[?12l[?25h[7d[?25l[?12l[?25ho[?25l[?12l[?25hp[?25l[?12l[?25ht[?25l[?12l[?25hi[?25l[?12l[?25ho[?25l[?12l[?25hn[?25l[?12l[?25h [?25l[?12l[?25hd[?25l[?12l[?25ho[?25l[?12l[?25hm[?25l[?12l[?25ha[?25l[?12l[?25hi[?25l[?12l[?25hn[?25l[?12l[?25h-[?25l[39d[K[?12l[?25h[7;16H[?25l[?12l[?25ha[?25l[?12l[?25hm[?25l[?12l[?25he[?25l[?12l[?25h-[?25l[?12l[?25hs[?25l[?12l[?25he[?25l[?12l[?25hr[?25l[?12l[?25hv[?25l[?12l[?25he[?25l[?12l[?25hr[?25l[?12l[?25hs[?25l[?12l[?25h [?25l[?12l[?25h1[?25l[?12l[?25h0[?25l[?12l[?25h.[?25l[?12l[?25h0[?25l[?12l[?25h.[?25l[?12l[?25h0[?25l[?12l[?25h.[?25l[?12l[?25h5[?25l[?12l[?25h3[?25l[1;53H(B[0;7m*[75G(B[m[?12l[?25h[7;36H;[K[?25l[?12l[?25h;[K[?25l[?12l[?25h;[K[?25l[?12l[?25h;[K[?25l[?12l[?25h;[K[?25l[?12l[?25h;[K[?25l[?12l[?25h;[K[?25l[?12l[?25h;[K[?25l[?12l[?25h;[K[?25l8.8.8.8, 1.1.1.1;[?12l[?25h[?25l[40;16H(B[0;7mM-D(B[m DOS Format (B[0;7mM-A(B[m Append     (B[0;7mM-B(B[m Backup File(B[0;7m^T(B[m Browse[K[41;2H(B[0;7mC(B[m Cancel[16G(B[0;7mM-M(B[m Mac Format (B[0;7mM-P(B[m Prepend    (B[0;7m^Q(B[m Discard buffer[K[40;70H[A(B[0;7mWrite to File: /etc/dhcp/dhcpd.conf                                         [39;36H(B[m[?12l[?25h[?25l[31G[1K (B[0;7m[ Writing... ](B[m[K[1;53H(B[0;7m [75G(B[m[39;30H(B[0;7m[ Wrote 11 lines ](B[m[40;16H(B[0;7m^O(B[m Write Out   (B[0;7m^F(B[m Where Is    (B[0;7m^K(B[m Cut         (B[0;7m^T(B[m Execute[41;2H(B[0;7mX(B[m Exit  [16G(B[0;7m^R(B[m Read File   (B[0;7m^\(B[m Replace     (B[0;7m^U(B[m Paste       (B[0;7m^J(B[m Justify[?12l[?25h[7;44H[?25l[39d[J[41d[?12l[?25h[41;1H[?1049l[23;0;0t[?1l>[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:40:47][0m [01;34m~/lab4[0m$ [7mecho "nameserver 8.8.8.[27m[7m8[27m[7m" | sudo tee /etc/netns/pc2/resolv.conf[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:40:47][0m [01;34m~/lab4[0m$ echo "nameserver 8.8.8.8" | sudo tee /etc/netns/pc2/resolv.conf
+[?2004lnameserver 8.8.8.8
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:40:54][0m [01;34m~/lab4[0m$ [7msudo ip netns exec pc2 [27m[7mp[27m[7ming -c 2 google.com[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:40:54][0m [01;34m~/lab4[0m$ sudo ip netns exec pc2 ping -c 2 google.com
+[?2004lPING google.com (142.250.109.100) 56(84) bytes of data.
+64 bytes from zr-in-f100.1e100.net (142.250.109.100): icmp_seq=1 ttl=108 time=48.0 ms
+64 bytes from zr-in-f100.1e100.net (142.250.109.100): icmp_seq=2 ttl=108 time=40.2 ms
+
+--- google.com ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1001ms
+rtt min/avg/max/mdev = 40.211/44.091/47.972/3.880 ms
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:40:59][0m [01;34m~/lab4[0m$ [7mcp /etc/dhcp/dhcpd.conf[27m[7m [27m[7m~/lab4/dhcpd.conf[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:40:59][0m [01;34m~/lab4[0m$ cp /etc/dhcp/dhcpd.conf ~/lab4/dhcpd.conf
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:41:14][0m [01;34m~/lab4[0m$  ** (wireshark:12556) 19:41:22.658155 [Capture [36mMESSAGE[0m] -- Capture Stop ...
+ ** (wireshark:12556) 19:41:22.708140 [Capture [36mMESSAGE[0m] -- Capture stopped.
+
+[?2004l[1]+  Done                       sudo wireshark
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:41:33][0m [01;34m~/lab4[0m$ [7msudo pkill dhcpd[27msudo pkill dhcpd
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:41:35][0m [01;34m~/lab4[0m$ [7msudo ip netns del pc2[27msudo ip netns del pc2
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:41:40][0m [01;34m~/lab4[0m$ [7msudo ip link del veth-p[27m[7mc[27m[7m1[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:41:40][0m [01;34m~/lab4[0m$ sudo ip link del veth-pc1
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:41:44][0m [01;34m~/lab4[0m$ [7msudo bash -c "iptables-[27m[7mr[27m[7mestore < /home/oksana/lab4/iptables_backup.rules"[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:41:44][0m [01;34m~/lab4[0m$ sudo bash -c "iptables-restore < /home/oksana/lab4/iptables_backup.rules"
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:41:53][0m [01;34m~/lab4[0m$ [7msudo iptables -t nat -L[27m [A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csudo iptables -t nat -L [A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[KL
+[?2004lChain PREROUTING (policy ACCEPT)
+target     prot opt source               destination         
+
+Chain INPUT (policy ACCEPT)
+target     prot opt source               destination         
+
+Chain OUTPUT (policy ACCEPT)
+target     prot opt source               destination         
+
+Chain POSTROUTING (policy ACCEPT)
+target     prot opt source               destination         
+MASQUERADE  all  --  user.local.bbn/24    anywhere            
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:41:58][0m [01;34m~/lab4[0m$ [7mhistory > ~/lab4/histor[27m[7my[27m[7m_lab4.txt[27m[A[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:41:58][0m [01;34m~/lab4[0m$ history > ~/lab4/history_lab4.txt
+[?2004l[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:42:04][0m [01;34m~/lab4[0m$ [7mdate[27mdate
+[?2004lTue Dec  1 19:42:09 EET 2026
+[?2004h[01;32moksana@DESKTOP-523JC61[0m [33m[2026-12-01 19:42:09][0m [01;34m~/lab4[0m$ учше[K[K[K[Kexit
+[?2004lexit
+
+Script done on 2026-12-01 17:42:25+00:00 [COMMAND_EXIT_CODE="0"]
